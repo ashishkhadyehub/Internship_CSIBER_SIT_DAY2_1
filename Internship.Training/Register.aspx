@@ -8,7 +8,7 @@
    
         <div class="mb-3 mt-3">
             <label>Name:</label>
-            <asp:TextBox ID="txtName" CssClass="form-control" runat="server"></asp:TextBox>
+            <asp:TextBox ID="txtName"  CssClass="form-control" runat="server"></asp:TextBox>
         </div>
         
         <div class="mb-3 mt-3">
