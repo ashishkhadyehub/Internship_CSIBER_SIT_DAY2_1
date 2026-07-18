@@ -21,7 +21,7 @@
             <label>Email:</label>
             <asp:TextBox TextMode="Email" ID="txtEmail" CssClass="form-control" runat="server"></asp:TextBox>
         </div>
-        <div class="mb-3 mt-3">
+       <%-- <div class="mb-3 mt-3">
             <label>DOB:</label>
             <asp:TextBox TextMode="Date" ID="txtDOB" CssClass="form-control" runat="server"></asp:TextBox>
         </div>
@@ -29,7 +29,7 @@
         <div class="mb-3 mt-3">
             <label>Address:</label>
             <asp:TextBox TextMode="MultiLine" ID="txtAddress" CssClass="form-control" runat="server"></asp:TextBox>
-        </div>
+        </div>--%>
         
         <div class="mb-3 mt-3">
             <label>City:</label>
@@ -41,7 +41,7 @@
                 <asp:ListItem>Nashik</asp:ListItem>
             </asp:DropDownList>
         </div>
-        <asp:Button runat="server" ID="btnSubmit" Text="Submit" CssClass="btn btn-outline-success" />
+        <asp:Button runat="server" OnClick="btnSubmit_Click" ID="btnSubmit" Text="Submit" CssClass="btn btn-outline-success" />
         
    
 </div>
