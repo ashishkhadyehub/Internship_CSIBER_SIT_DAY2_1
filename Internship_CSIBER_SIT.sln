@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Internship.Training", "Inte
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ERS", "ERS\ERS.csproj", "{609958BB-4DA4-45DA-9A1B-4D3430BE3C1E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dotnetCore.Training", "dotnetCore.Training\dotnetCore.Training.csproj", "{E05263CB-53EB-400E-AC78-190C31EBC430}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{609958BB-4DA4-45DA-9A1B-4D3430BE3C1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{609958BB-4DA4-45DA-9A1B-4D3430BE3C1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{609958BB-4DA4-45DA-9A1B-4D3430BE3C1E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E05263CB-53EB-400E-AC78-190C31EBC430}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E05263CB-53EB-400E-AC78-190C31EBC430}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E05263CB-53EB-400E-AC78-190C31EBC430}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E05263CB-53EB-400E-AC78-190C31EBC430}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
