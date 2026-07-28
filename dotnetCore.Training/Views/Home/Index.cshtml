@@ -1,4 +1,4 @@
-﻿@model Student
+﻿@model List<Student>
 @{
     ViewData["Title"] = "Home Page";
 }
@@ -8,8 +8,12 @@
    
     <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
 </div>
-<ul>
-    <li>Roll No: @Model.Id</li>
-    <li>Student Name: @Model.Name</li>
-    <li>City: @Model.City</li>
-</ul>
+@foreach(var student in Model)
+{
+    <ul>
+        <li>Roll No: @student.Id</li>
+        <li>Name: @student.Name</li>
+        <li>City: @student.City</li>
+    </ul>
+    <hr />
+}
