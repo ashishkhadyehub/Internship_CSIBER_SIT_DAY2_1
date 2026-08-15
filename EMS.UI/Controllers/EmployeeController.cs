@@ -96,6 +96,12 @@ namespace EMS.UI.Controllers
         public IActionResult Profile(Employee employee)
         {
             _employeeRepo.UpdateEmployee(employee);
+
+            var branchlist = _branchRepo.GetAll();
+            ViewBag.BranchList = new SelectList(branchlist, "BranchName", "BranchName");
+
+            var deptlist = _deptRepo.GetAll();
+            ViewBag.DeptList = new SelectList(deptlist, "Name", "Name");
             return View();
         }
 
